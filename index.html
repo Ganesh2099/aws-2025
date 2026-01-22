@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Static Website Hosting</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #FF9900;
+        }
+        .aws-info {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-left: 5px solid #FF9900;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to My AWS Hosted Website</h1>
+    <p>This page is hosted entirely on **Amazon Simple Storage Service (S3)**, demonstrating a common use case for static website hosting on AWS.</p>
+
+    <div class="aws-info">
+        <h2>Key AWS Services Used:</h2>
+        <ul>
+            <li><strong>Amazon S3:</strong> Stores the HTML, CSS, images, and other assets for this site.</li>
+            <li><strong>Static Website Hosting:</strong> An S3 bucket property that enables it to function as a web server, using `index.html` as the default root object.</li>
+            <li><strong>IAM:</strong> Identity and Access Management used to grant necessary permissions for public access.</li>
+            <li><strong>Amazon Route 53 (Optional):</strong> Used for custom domain name routing.</li>
+            <li><strong>Amazon CloudFront (Optional):</strong> A Content Delivery Network (CDN) that can be used to improve performance and provide HTTPS access.</li>
+        </ul>
+    </div>
+
+    <p>This is a basic, serverless approach to web hosting, perfect for simple static sites.</p>
+</div>
+
+</body>
+</html>

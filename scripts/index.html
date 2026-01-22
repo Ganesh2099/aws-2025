@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AWS Cloud Learning Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111827, #1e3a8a);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #fbbf24;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav {
+            background: #020617;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #fbbf24;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #fbbf24;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #1e293b;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #cbd5f5;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .cta h2 {
+            font-size: 2.3rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 25px;
+        }
+
+        .cta a {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #fbbf24;
+            color: #020617;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        footer span {
+            color: #fbbf24;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AWS Cloud Learning Hub</h1>
+    <p>Master Amazon Web Services with hands-on labs, real-world DevOps practices, and production-grade architectures.</p>
+</header>
+
+<nav>
+    <a href="#services">AWS Services</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#devops">DevOps on AWS</a>
+    <a href="#learn">Learn</a>
+</nav>
+
+<section id="services">
+    <h2 class="section-title">Core AWS Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>EC2</h3>
+            <p>Scalable virtual servers to run applications with full control over OS, networking, and storage.</p>
+        </div>
+        <div class="card">
+            <h3>S3</h3>
+            <p>Highly durable object storage for backups, static websites, logs, and big data workloads.</p>
+        </div>
+        <div class="card">
+            <h3>RDS</h3>
+            <p>Managed relational databases with automated backups, patching, and high availability.</p>
+        </div>
+        <div class="card">
+            <h3>IAM</h3>
+            <p>Secure access management using users, roles, policies, and least-privilege principles.</p>
+        </div>
+    </div>
+</section>
+
+<section id="architecture">
+    <h2 class="section-title">AWS Architecture Best Practices</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>High Availability</h3>
+            <p>Multi-AZ deployments with Load Balancers and Auto Scaling for fault tolerance.</p>
+        </div>
+        <div class="card">
+            <h3>Security First</h3>
+            <p>VPC isolation, Security Groups, NACLs, encryption at rest and in transit.</p>
+        </div>
+        <div class="card">
+            <h3>Cost Optimization</h3>
+            <p>Right sizing, Reserved Instances, Spot instances, and monitoring with Cost Explorer.</p>
+        </div>
+    </div>
+</section>
+
+<section id="devops">
+    <h2 class="section-title">DevOps on AWS</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>CI/CD</h3>
+            <p>Automated pipelines using GitHub Actions, Jenkins, CodePipeline, and CodeBuild.</p>
+        </div>
+        <div class="card">
+            <h3>Containers</h3>
+            <p>Build and deploy microservices using Docker, EKS, and ECS.</p>
+        </div>
+        <div class="card">
+            <h3>IaC</h3>
+            <p>Provision infrastructure using Terraform, CloudFormation, and reusable modules.</p>
+        </div>
+    </div>
+</section>
+
+<section id="learn">
+    <div class="cta">
+        <h2>Start Your AWS Journey Today 🚀</h2>
+        <p>Learn cloud the right way — hands-on, production-ready, and interview-focused.</p>
+        <a href="#">Explore Labs</a>
+    </div>
+</section>
+
+<footer>
+    © 2025 <span>AWS Cloud Learning Hub</span> | Built for Cloud & DevOps Engineers
+</footer>
+
+</body>
+</html>
